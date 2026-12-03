@@ -1,0 +1,56 @@
+{
+  "site": "solanabali",
+  "originalUrl": "https://solanabali.com/",
+  "originalDomain": "solanabali.com",
+  "siteType": "single-page",
+  "industry": "wellness-retreat",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Lora",
+    "allowed": ["Lora"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#FFC845", "#253A31"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.32,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#101 Luxury Editorial",
+    "supporting": ["#12 Organic Modernism"],
+    "layout": ["#62 Asymmetric Grid Design", "#63 Split-Screen Layout"],
+    "interaction": ["#71 Micro-interaction-Driven UI"]
+  },
+  "notes": [
+    "One Lora family across the site, matching the original site's primary font and wordmark character.",
+    "No inter-section gaps; 5px media and card grid gaps.",
+    "Original Solana images are resized and served locally as WebP; original PNG logos retained.",
+    "No carousels, playback controls, slide numbers, pinned sections, or original-site navigation links."
+  ]
+}

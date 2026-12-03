@@ -1,0 +1,18 @@
+{
+  "site": "solanabali",
+  "industry": "wellness-retreat",
+  "style": {
+    "primary": "#101 Luxury Editorial",
+    "supporting": ["#12 Organic Modernism"],
+    "layout": ["#62 Asymmetric Grid Design", "#63 Split-Screen Layout"],
+    "interaction": ["#71 Micro-interaction-Driven UI"]
+  },
+  "fonts": ["Lora"],
+  "palette": ["#FFC845", "#253A31", "#F6F2EF", "#403D3B"],
+  "hero": "split screen: original gold wordmark on a deep forest panel left, unmasked dusk resort photograph right",
+  "sections": ["split hero", "sanctuary photo and portrait composition", "three full-height retreat portraits", "architectural sketch and three-column principles", "interactive day retreat tabs", "asymmetric Bali gallery", "compact contact and footer"],
+  "motifs": ["gold sun arc from the Solana wordmark"],
+  "components": ["DayRetreatTabs", "MobileNavigation", "ResponsiveImage"],
+  "header": "sticky forest, original gold logo left, sentence-case navigation right",
+  "footer": "short forest footer with gold logo and aligned contact links"
+}

@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.vercel/
+qa/
+audit/
+.research/
+*.log
+*.tsbuildinfo
+.env*
+.DS_Store
